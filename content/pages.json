@@ -3666,10 +3666,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T03:02:18.967Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T03:02:18.967Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T03:44:02.468Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/home-01-rheem-heat-pump-hot-water-system-installed-bes.jpg",
+    "featuredImageAlt": "Heat pump hot water unit beside brick home with harbour view"
   }
 ]
