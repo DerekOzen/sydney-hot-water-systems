@@ -3601,5 +3601,53 @@
     "updatedBy": "joshua",
     "featuredImageAlt": "Rheem 26L Metro Continuous Flow Gas Hot Water System, 60 Degree",
     "featuredImage": "/uploads/rheem-compact-25l-electric-hot-water-sytem.jpg"
+  },
+  {
+    "id": "pg-194",
+    "path": "/continuous-flow-vs-storage-hot-water",
+    "type": "post",
+    "title": "Continuous Flow vs Storage Hot Water: Which Suits Your Home?",
+    "seoTitle": "Continuous Flow vs Storage Hot Water: Which Suits Your Home?",
+    "seoDescription": "Compare continuous flow and storage hot water on supply, running costs, space and household size, so you can choose the right format for your Sydney home.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-14T01:45:06.344Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T01:45:06.344Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-197",
+    "path": "/how-old-is-my-hot-water-system",
+    "type": "post",
+    "title": "How Old Is My Hot Water System? Read the Data Plate",
+    "seoTitle": "How Old Is My Hot Water System? Read the Data Plate",
+    "seoDescription": "Find and read the data plate on your hot water system to work out its age, capacity and type, and what that means for servicing, repairs and replacement.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-14T01:45:06.344Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T01:45:06.344Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-272",
+    "path": "/moving-a-hot-water-system",
+    "type": "post",
+    "title": "Moving a Hot Water System: What Relocation Involves",
+    "seoTitle": "Moving a Hot Water System: What Relocation Involves",
+    "seoDescription": "Thinking of moving your hot water system? What relocation involves, from new pipework and gas or electrical work to valves, drainage and compliance.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-14T01:45:06.344Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T01:45:06.344Z",
+    "updatedBy": "gabriel"
   }
 ]
