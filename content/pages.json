@@ -3612,11 +3612,13 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:45:06.344Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:45:06.344Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:48:26.097Z",
+    "updatedBy": "gabriel",
+    "featuredImageAlt": "Continuous flow gas hot water unit mounted on the outside brick wall of a Sydney home",
+    "featuredImage": "/uploads/continuous-flow-vs-storage-hot-water-whi-58803306.jpg"
   },
   {
     "id": "pg-197",
