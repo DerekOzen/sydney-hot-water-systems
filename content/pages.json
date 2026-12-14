@@ -3630,11 +3630,13 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T01:45:06.344Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T01:45:06.344Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T01:51:51.171Z",
+    "updatedBy": "gabriel",
+    "featuredImageAlt": "Data plate on an electric storage hot water tank in a Sydney laundry, showing model and capacity",
+    "featuredImage": "/uploads/how-old-is-my-hot-water-system-how-to-re-4fae4746.jpg"
   },
   {
     "id": "pg-272",
