@@ -1,0 +1,233 @@
+{
+  "blocks": [
+    {
+      "id": "b-1",
+      "type": "section",
+      "props": {
+        "label": "Hot Water Guides and Resources",
+        "role": "section",
+        "html": "<div class=\"nifty-mockup\">\n<style>\nbody{margin:0}\n.shws-res{\n  --navy:#20386e; --navy-900:#0d1426; --navy-700:#1a2b55; --navy-50:#eef2f9;\n  --red:#cb4236; --red-700:#a3332a; --red-acc:#d64e41; --red-50:#fdefed; --red-300:#e8776c;\n  --gold:#e0a93a; --ink:#101728; --body:#5f6877; --muted:#7a8496;\n  --line:#e5e9f1; --line-card:#e7ecf3; --line-hover:#d9e1ec; --paper:#ffffff; --paper-2:#f5f7fb;\n  --d-body:#c4d0e6; --d-muted:#8e9cba;\n  --r-sm:10px; --r:16px; --r-lg:20px; --r-pill:999px;\n  --ff-head:\"Jost\",\"Jost Fallback\",\"Segoe UI\",system-ui,-apple-system,Arial,sans-serif;\n  --ff-body:\"Montserrat\",\"Montserrat Fallback\",\"Segoe UI\",system-ui,-apple-system,Arial,sans-serif;\n  --t:.24s; --ease:cubic-bezier(.4,.16,.2,1);\n  font-family:var(--ff-body);color:var(--body);font-size:17px;line-height:1.72;background:var(--paper);-webkit-font-smoothing:antialiased}\n.shws-res *,.shws-res *::before,.shws-res *::after{box-sizing:border-box}\n.shws-res h1,.shws-res h2,.shws-res h3{font-family:var(--ff-head);color:var(--ink);font-weight:500;margin:0 0 .5em;line-height:1.14;text-wrap:balance}\n.shws-res p{margin:0 0 1rem;text-wrap:pretty}\n.shws-res p:last-child{margin-bottom:0}\n.shws-res svg{display:block}\n.shws-res .ico{width:1em;height:1em;fill:currentColor;flex:0 0 auto}\n.shws-res .res-sprite{position:absolute;width:0;height:0;overflow:hidden}\n.shws-res :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}\n.shws-res .res-wrap{width:100%;max-width:1150px;margin-inline:auto;padding-inline:24px;position:relative}\n.shws-res section[id]{scroll-margin-top:110px}\n\n/* breadcrumb (matches the site's loc-crumbs) */\n.shws-res .loc-crumbs{background:var(--paper-2);border-bottom:1px solid var(--line)}\n.shws-res .loc-crumbs .crumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;list-style:none;margin:0;padding:11px 0;color:var(--muted);font-size:.82rem;background:transparent}\n.shws-res .loc-crumbs .crumbs li{display:flex;align-items:center;gap:.5em;margin:0;min-width:0}\n.shws-res .loc-crumbs .crumbs li+li::before{content:\"\";width:5px;height:5px;border-radius:50%;background:var(--red);flex:none}\n.shws-res .loc-crumbs .crumbs a{color:var(--muted);text-decoration:none}\n.shws-res .loc-crumbs .crumbs a:hover{color:var(--navy)}\n.shws-res .loc-crumbs .crumbs [aria-current]{color:var(--ink);font-weight:600}\n\n/* buttons (match the site's btn, btn-primary and btn-onDark) */\n.shws-res .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.7em;font-family:var(--ff-head);font-weight:600;font-size:.98rem;line-height:1.2;letter-spacing:.015em;padding:14px 28px;border-radius:var(--r-pill);border:1.5px solid transparent;cursor:pointer;text-decoration:none;min-height:58px;-webkit-user-select:none;user-select:none;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease),color var(--t) var(--ease),transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}\n.shws-res .btn .ico{width:16px;height:16px;transition:transform var(--t) var(--ease)}\n.shws-res .btn:hover .ico-phone{transform:rotate(-12deg) scale(1.08)}\n.shws-res .btn-primary{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 12px 26px -12px rgba(203,66,54,.85)}\n.shws-res .btn-primary:hover{background:var(--red-700);border-color:var(--red-700);color:#fff;transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(203,66,54,.9)}\n.shws-res .btn-onDark{background:transparent;color:#fff;border-color:rgba(255,255,255,.42)}\n.shws-res .btn-onDark:hover{background:#fff;color:var(--navy-900);border-color:#fff;transform:translateY(-2px)}\n.shws-res .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}\n\n/* hero with topic picker */\n.shws-res .res-hero{position:relative;overflow:hidden;color:#fff;isolation:isolate;background:linear-gradient(150deg,#1b2b4f 0%,#111b33 58%,#0b1120 100%)}\n.shws-res .res-hero::before{content:\"\";position:absolute;inset:0;z-index:-1;pointer-events:none;\n  background:radial-gradient(70% 100% at 0% 0%,rgba(224,169,58,.13),transparent 60%),radial-gradient(55% 90% at 100% 100%,rgba(203,66,54,.17),transparent 62%)}\n.shws-res .res-hero>.res-wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:46px;align-items:center;padding-block:clamp(48px,6vw,84px)}\n.shws-res .res-hero .res-eb{display:inline-flex;align-items:center;gap:9px;font:700 .74rem/1 var(--ff-head);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}\n.shws-res .res-hero .res-eb::before{content:\"\";width:9px;height:9px;border-radius:50%;background:var(--red-acc);box-shadow:0 0 0 4px rgba(214,78,65,.25)}\n.shws-res .res-hero h1{color:#fff;font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px}\n.shws-res .res-hero h1 .accent{color:var(--gold)}\n.shws-res .res-hero .res-lede{margin:0;max-width:58ch;color:#d4dbe6;font-size:clamp(1.02rem,1.4vw,1.12rem);line-height:1.62}\n.shws-res .res-trust{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.14)}\n.shws-res .res-trust li{display:inline-flex;align-items:center;gap:.5rem;margin:0;font-size:.88rem;font-weight:600;line-height:1.4;color:var(--d-body)}\n.shws-res .res-trust .ico{width:16px;height:16px;color:var(--gold)}\n.shws-res .res-topics{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);border-radius:var(--r-lg);padding:22px 22px 18px;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}\n.shws-res .res-topics>b{display:block;font:600 1.04rem/1.3 var(--ff-head);color:#fff;margin:0 0 2px}\n.shws-res .res-topics>span{display:block;font-size:.84rem;line-height:1.5;color:var(--d-muted);margin:0 0 14px}\n.shws-res .res-topics ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}\n.shws-res .res-topics li{margin:0}\n.shws-res .res-topics a{display:flex;align-items:center;gap:.75rem;min-height:52px;padding:12px 14px;border-radius:var(--r);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;font:600 .93rem/1.35 var(--ff-head);text-decoration:none;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease),transform var(--t) var(--ease)}\n.shws-res .res-topics a:hover{background:rgba(224,169,58,.14);border-color:var(--gold);transform:translateX(3px)}\n.shws-res .res-topics a .ico{width:16px;height:16px;color:var(--gold)}\n.shws-res .res-topics a .go{margin-left:auto;width:12px;height:12px;color:var(--d-muted)}\n.shws-res .res-topics a.urgent{background:rgba(203,66,54,.22);border-color:rgba(232,119,108,.45)}\n.shws-res .res-topics a.urgent:hover{background:rgba(203,66,54,.36);border-color:var(--red-300)}\n.shws-res .res-topics a.urgent .ico{color:#ffb3ab}\n\n/* sections and headings */\n.shws-res .res-sec{padding:clamp(52px,6.4vw,86px) 0}\n.shws-res .res-sec--white{background:var(--paper)}\n.shws-res .res-sec--tint{background:var(--paper-2)}\n.shws-res .res-head{max-width:760px;margin:0 0 34px}\n.shws-res .res-head.center{margin-inline:auto;text-align:center}\n.shws-res .res-label{display:inline-block;font:600 .72rem/1 var(--ff-head);letter-spacing:.14em;text-transform:uppercase;color:var(--red-acc);margin:0 0 11px}\n.shws-res .res-head h2{position:relative;margin:0;padding-bottom:16px;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.16}\n.shws-res .res-head h2::after{content:\"\";position:absolute;left:0;bottom:0;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold) 0%,var(--red) 100%)}\n.shws-res .res-head.center h2::after{left:50%;margin-left:-32px}\n\n/* short answer + prose */\n.shws-res .res-ans{max-width:80ch;margin:0 0 26px;padding:20px 22px;background:var(--navy-50);border:1px solid var(--line-hover);border-left:5px solid var(--red);border-radius:12px}\n.shws-res .res-ans .ab-t{display:block;font:600 .78rem/1.2 var(--ff-head);letter-spacing:.12em;text-transform:uppercase;color:var(--red-700);margin:0 0 .45rem}\n.shws-res .res-ans p{margin:0;font-size:1.02rem;line-height:1.66;color:var(--ink)}\n.shws-res .res-prose{max-width:78ch}\n.shws-res .res-prose p{font-size:1.02rem;line-height:1.72;color:#2b3444}\n.shws-res .res-prose a,.shws-res .res-faq .fq-body a{color:var(--red-700);font-weight:600;text-decoration:underline;text-underline-offset:2px}\n.shws-res .res-prose a:hover,.shws-res .res-faq .fq-body a:hover{color:var(--navy)}\n\n/* guide cards */\n.shws-res .res-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}\n.shws-res .res-card{display:flex;flex-direction:column;gap:.5rem;padding:24px 22px;background:#fff;border:1px solid var(--line-card);border-radius:var(--r);text-decoration:none;transition:transform .18s,box-shadow .18s,border-color .18s}\n.shws-res .res-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px -22px rgba(13,20,38,.32);border-color:var(--line-hover)}\n.shws-res .res-card .ico{width:20px;height:20px;color:var(--red-acc)}\n.shws-res .res-card b{font:600 1.08rem/1.3 var(--ff-head);color:var(--navy-900)}\n.shws-res .res-card span{font-size:.93rem;line-height:1.56;color:var(--body)}\n\n/* FAQ */\n.shws-res .res-faq{max-width:860px;margin:0 auto}\n.shws-res .faq{background:#fff;border:1px solid var(--line-card);border-radius:12px;margin:0 0 11px;overflow:hidden;transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}\n.shws-res .faq[open]{border-color:var(--line-hover);box-shadow:0 18px 42px -26px rgba(13,20,38,.3)}\n.shws-res .faq>summary{display:flex;align-items:center;gap:.9rem;cursor:pointer;list-style:none;min-height:44px;padding:17px 20px;font:600 1.02rem/1.4 var(--ff-head);color:var(--navy-900);transition:background-color var(--t) var(--ease)}\n.shws-res .faq>summary::-webkit-details-marker{display:none}\n.shws-res .faq>summary:hover{background:var(--paper-2)}\n.shws-res .faq .fq-mark{flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--red-50);color:var(--red-acc);transition:transform var(--t) var(--ease),background-color var(--t) var(--ease),color var(--t) var(--ease)}\n.shws-res .faq .fq-mark .ico{width:12px;height:12px}\n.shws-res .faq[open] .fq-mark{transform:rotate(180deg);background:var(--red);color:#fff}\n.shws-res .faq .fq-body{padding:0 20px 18px 60px}\n.shws-res .faq .fq-body p{margin:0;font-size:.97rem;line-height:1.66;color:var(--body)}\n\n/* end call to action */\n.shws-res .res-cta{position:relative;overflow:hidden;isolation:isolate;border-radius:var(--r-lg);padding:clamp(32px,4vw,50px) clamp(24px,4vw,48px);background:linear-gradient(150deg,#0d1426,#17223b);color:#fff;box-shadow:0 24px 60px -34px rgba(13,20,38,.6)}\n.shws-res .res-cta::after{content:\"\";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(55% 120% at 100% 100%,rgba(203,66,54,.24),transparent 60%)}\n.shws-res .res-cta .res-label{color:var(--gold)}\n.shws-res .res-cta h2{color:#fff;margin:0 0 11px;max-width:24ch;font-size:clamp(1.5rem,2.7vw,2.05rem);line-height:1.16}\n.shws-res .res-cta p{margin:0;max-width:62ch;color:#c7d0df;line-height:1.62}\n.shws-res .res-cta .ec-note{margin-top:18px;font-size:.86rem;color:var(--d-muted)}\n\n@media (max-width:1024px){\n  .shws-res .res-hero>.res-wrap{grid-template-columns:1fr;gap:30px}\n  .shws-res .res-cards{grid-template-columns:repeat(2,minmax(0,1fr))}\n}\n@media (max-width:760px){\n  .shws-res{font-size:16px}\n  .shws-res .res-wrap{padding-inline:20px}\n  .shws-res .res-cards{grid-template-columns:1fr}\n  .shws-res .btns .btn{width:100%}\n  .shws-res .res-topics{padding:18px 16px 15px}\n  .shws-res .faq>summary{padding:16px 18px;font-size:.98rem}\n  .shws-res .faq .fq-body{padding:0 18px 18px}\n}\n@media (prefers-reduced-motion:reduce){\n  .shws-res *{transition-duration:1ms!important}\n  .shws-res .btn:hover,.shws-res .res-card:hover,.shws-res .res-topics a:hover{transform:none}\n}\n</style>\n<div class=\"shws-res\">\n<svg class=\"res-sprite\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n<symbol id=\"shr-file\" viewBox=\"0 0 384 512\"><path d=\"M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM112 256H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16z\"></path></symbol>\n<symbol id=\"shr-chev\" viewBox=\"0 0 320 512\"><path d=\"M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z\"></path></symbol>\n<symbol id=\"shr-chev-down\" viewBox=\"0 0 512 512\"><path d=\"M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z\"></path></symbol>\n<symbol id=\"shr-phone\" viewBox=\"0 0 512 512\"><path d=\"M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z\"></path></symbol>\n<symbol id=\"shr-clock\" viewBox=\"0 0 512 512\"><path d=\"M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z\"></path></symbol>\n<symbol id=\"shr-id\" viewBox=\"0 0 576 512\"><path d=\"M528 32H48C21.5 32 0 53.5 0 80v16h576V80c0-26.5-21.5-48-48-48zM0 432c0 26.5 21.5 48 48 48h480c26.5 0 48-21.5 48-48V128H0v304zm352-232c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16zm0 64c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16zm0 64c0-4.4 3.6-8 8-8h144c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H360c-4.4 0-8-3.6-8-8v-16zM176 192a64 64 0 1 1 0 128 64 64 0 1 1 0-128zM67.1 396.2C75.5 370.5 99.6 352 128 352h8.2c12.3 5.1 25.7 8 39.8 8s27.6-2.9 39.8-8H224c28.4 0 52.5 18.5 60.9 44.2c3.7 11.3-5.1 23.8-17 23.8H84.1c-11.9 0-20.7-12.5-17-23.8z\"></path></symbol>\n<symbol id=\"shr-check\" viewBox=\"0 0 448 512\"><path d=\"M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z\"></path></symbol>\n<symbol id=\"shr-warn\" viewBox=\"0 0 512 512\"><path d=\"M256 32c14.2 0 27.3 7.5 34.5 19.8l216 368c7.3 12.4 7.3 27.7 .2 40.1S486.3 480 472 480H40c-14.3 0-27.6-7.7-34.7-20.1s-7-27.8 .2-40.1l216-368C228.7 39.5 241.8 32 256 32zm0 128c-13.3 0-24 10.7-24 24V296c0 13.3 10.7 24 24 24s24-10.7 24-24V184c0-13.3-10.7-24-24-24zm32 224a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z\"></path></symbol>\n</svg>\n<main class=\"shws-parramatta\" id=\"main\">\n\n<nav aria-label=\"Breadcrumb\" class=\"loc-crumbs\">\n<div class=\"res-wrap\">\n<ol class=\"crumbs\">\n<li><a href=\"/\">Home</a></li>\n<li><span aria-current=\"page\">Resources</span></li>\n</ol>\n</div>\n</nav>\n\n<section class=\"res-hero\">\n<div class=\"res-wrap\">\n<div>\n<span class=\"res-eb\">Resources · Sydney</span>\n<h1>Hot Water Guides and <span class=\"accent\">Resources</span></h1>\n<p class=\"res-lede\">Straight answers from a licensed Sydney hot water team: how to choose a system, what affects the cost, how long a unit should last and how to keep yours running safely. Every guide points you to the right next step, whether that is a service, a repair or a replacement.</p>\n<div class=\"btns\">\n<a class=\"btn btn-onDark btn-lg\" href=\"tel:1300096668\"><svg class=\"ico ico-phone\" aria-hidden=\"true\"><use href=\"#shr-phone\"></use></svg><span>Call 1300 096 668</span></a>\n<label class=\"btn btn-primary btn-lg\" data-quote-open=\"\" for=\"shws-quote\" role=\"button\" tabindex=\"0\"><span>Request a quote</span></label>\n</div>\n<ul class=\"res-trust\">\n<li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-id\"></use></svg>Licensed team</li>\n<li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-clock\"></use></svg>Phone attended 24 hours</li>\n<li><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-check\"></use></svg>Six major brands supplied and installed</li>\n</ul>\n</div>\n<div class=\"res-topics\">\n<b>Browse by topic</b>\n<span>Three topics, 13 guides.</span>\n<ul>\n<li><a href=\"#t0\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><span>Choosing the right system</span><svg class=\"ico go\" aria-hidden=\"true\"><use href=\"#shr-chev\"></use></svg></a></li>\n<li><a href=\"#t1\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><span>Costs, rebates and installation</span><svg class=\"ico go\" aria-hidden=\"true\"><use href=\"#shr-chev\"></use></svg></a></li>\n<li><a href=\"#t2\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><span>Age, upkeep and replacement</span><svg class=\"ico go\" aria-hidden=\"true\"><use href=\"#shr-chev\"></use></svg></a></li>\n<li><a class=\"urgent\" href=\"/hot-water-problems/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-warn\"></use></svg><span>Hot water not working? Find the fault</span><svg class=\"ico go\" aria-hidden=\"true\"><use href=\"#shr-chev\"></use></svg></a></li>\n</ul>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--white\">\n<div class=\"res-wrap\">\n<div class=\"res-head\">\n<span class=\"res-label\">About these guides</span>\n<h2>Practical hot water advice for Sydney homes</h2>\n</div>\n<div class=\"res-ans\">\n<b class=\"ab-t\">The short answer</b>\n<p>These guides are written by Sydney Hot Water Systems, a licensed team that supplies, installs and repairs hot water systems for homes and businesses across Sydney. They explain how to choose a system, what affects the price, how rebates work and how to look after the unit you already have, in plain English.</p>\n</div>\n<div class=\"res-prose\">\n<p>Each guide answers one question properly, with a short summary up front and common questions at the end. Costs and rebates are covered in general terms, because the right figure depends on your home, the system you choose and the eligibility rules at the time you buy.</p>\n<p>If your hot water has stopped working, skip the reading and start with our guide to <a href=\"/hot-water-problems/\">common hot water problems</a>, or <a href=\"/services/hot-water-repairs/\">book a hot water repair</a> and we will come to you.</p>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--tint\" id=\"t0\">\n<div class=\"res-wrap\">\n<div class=\"res-head\">\n<span class=\"res-label\">Topic</span>\n<h2>Choosing the right system</h2>\n</div>\n<div class=\"res-cards\">\n<a class=\"res-card\" href=\"/resources/gas-vs-electric-vs-heat-pump/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Gas vs electric vs heat pump</b><span>Upfront cost, running cost and lifespan compared.</span></a>\n<a class=\"res-card\" href=\"/resources/heat-pump-hot-water-explained/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Heat pump hot water explained</b><span>How it works, and whether it is worth it for your home.</span></a>\n<a class=\"res-card\" href=\"/continuous-flow-vs-storage-hot-water/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Continuous flow vs storage</b><span>Supply, space and running costs side by side.</span></a>\n<a class=\"res-card\" href=\"/resources/what-size-hot-water-system/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>What size system do you need?</b><span>Sizing by household and number of bathrooms.</span></a>\n<a class=\"res-card\" href=\"/resources/hot-water-brands-compared/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Rheem vs Rinnai vs Dux</b><span>Range, reliability, warranty and value.</span></a>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--white\" id=\"t1\">\n<div class=\"res-wrap\">\n<div class=\"res-head\">\n<span class=\"res-label\">Topic</span>\n<h2>Costs, rebates and installation</h2>\n</div>\n<div class=\"res-cards\">\n<a class=\"res-card\" href=\"/resources/hot-water-system-cost-guide-sydney/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Hot water system cost guide</b><span>What drives the price of a new system in Sydney.</span></a>\n<a class=\"res-card\" href=\"/resources/nsw-hot-water-rebates-explained/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>NSW hot water rebates explained</b><span>How rebates work and who can claim them.</span></a>\n<a class=\"res-card\" href=\"/moving-a-hot-water-system/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Moving a hot water system</b><span>What relocation involves, and when replacing makes more sense.</span></a>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--tint\" id=\"t2\">\n<div class=\"res-wrap\">\n<div class=\"res-head\">\n<span class=\"res-label\">Topic</span>\n<h2>Age, upkeep and replacement</h2>\n</div>\n<div class=\"res-cards\">\n<a class=\"res-card\" href=\"/resources/how-long-do-hot-water-systems-last/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>How long do hot water systems last?</b><span>Typical lifespans by type, and what shortens them.</span></a>\n<a class=\"res-card\" href=\"/how-old-is-my-hot-water-system/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>How old is my hot water system?</b><span>Reading the data plate to work out its age.</span></a>\n<a class=\"res-card\" href=\"/resources/hot-water-maintenance-guide/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Hot water maintenance guide</b><span>Simple care that helps your system last longer.</span></a>\n<a class=\"res-card\" href=\"/resources/hot-water-safety-checks/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Hot water safety checks</b><span>Gas, pressure and scald risks to watch for.</span></a>\n<a class=\"res-card\" href=\"/resources/repair-or-replace-hot-water/\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-file\"></use></svg><b>Repair or replace?</b><span>How to weigh age, cost and reliability.</span></a>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--white\">\n<div class=\"res-wrap\">\n<div class=\"res-head center\">\n<span class=\"res-label\">Questions</span>\n<h2>About our hot water guides</h2>\n</div>\n<div class=\"res-faq\">\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Who writes these hot water guides?</summary>\n<div class=\"fq-body\"><p>The guides are written by Sydney Hot Water Systems, a licensed team that supplies, installs, services and repairs hot water systems across Sydney. They draw on the systems and faults our plumbers deal with on real jobs.</p></div>\n</details>\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Are the prices in the guides fixed?</summary>\n<div class=\"fq-body\"><p>No. The guides explain what drives the cost, such as the type and size of the system, access, and any changes to pipework, gas or electrical supply. For a firm price on your home, request a quote.</p></div>\n</details>\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Are the rebate details up to date?</summary>\n<div class=\"fq-body\"><p>Rebates and incentives change from time to time. The rebate guide explains how they generally work, so confirm your current eligibility with an accredited installer before you buy.</p></div>\n</details>\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Can I get advice about my own system?</summary>\n<div class=\"fq-body\"><p>Yes. Call 1300 096 668 and tell us the type of system, roughly how old it is and what it is doing. A photo of the <a href=\"/how-old-is-my-hot-water-system/\">data plate on your unit</a> helps us give you a clearer answer. The line is attended 24 hours.</p></div>\n</details>\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Do you supply the brands covered in the guides?</summary>\n<div class=\"fq-body\"><p>Yes. We supply and install six major brands: Aquamax, Dux, EvoHeat, Rheem, Rinnai and Thermann.</p></div>\n</details>\n<details class=\"faq\">\n<summary><span class=\"fq-mark\"><svg class=\"ico\" aria-hidden=\"true\"><use href=\"#shr-chev-down\"></use></svg></span>Where do you work?</summary>\n<div class=\"fq-body\"><p>Across Greater Sydney, for homes and businesses.</p></div>\n</details>\n</div>\n</div>\n</section>\n\n<section class=\"res-sec res-sec--tint\">\n<div class=\"res-wrap\">\n<div class=\"res-cta\">\n<span class=\"res-label\">Need it sorted?</span>\n<h2>Hot water playing up right now?</h2>\n<p>Skip the reading. Call the 24 hour line, or request a quote and we will come back to you with a price.</p>\n<div class=\"btns\">\n<a class=\"btn btn-onDark btn-lg\" href=\"tel:1300096668\"><svg class=\"ico ico-phone\" aria-hidden=\"true\"><use href=\"#shr-phone\"></use></svg><span>Call 1300 096 668</span></a>\n<label class=\"btn btn-primary btn-lg\" data-quote-open=\"\" for=\"shws-quote\" role=\"button\" tabindex=\"0\"><span>Request a quote</span></label>\n</div>\n<p class=\"ec-note\">Licensed team. Phone attended 24 hours. Six major brands supplied and installed.</p>\n</div>\n</div>\n</section>\n\n</main>\n</div>\n</div>"
+      }
+    }
+  ],
+  "css": "\nbody{margin:0}\n.shws-res{\n  --navy:#20386e; --navy-900:#0d1426; --navy-700:#1a2b55; --navy-50:#eef2f9;\n  --red:#cb4236; --red-700:#a3332a; --red-acc:#d64e41; --red-50:#fdefed; --red-300:#e8776c;\n  --gold:#e0a93a; --ink:#101728; --body:#5f6877; --muted:#7a8496;\n  --line:#e5e9f1; --line-card:#e7ecf3; --line-hover:#d9e1ec; --paper:#ffffff; --paper-2:#f5f7fb;\n  --d-body:#c4d0e6; --d-muted:#8e9cba;\n  --r-sm:10px; --r:16px; --r-lg:20px; --r-pill:999px;\n  --ff-head:\"Jost\",\"Jost Fallback\",\"Segoe UI\",system-ui,-apple-system,Arial,sans-serif;\n  --ff-body:\"Montserrat\",\"Montserrat Fallback\",\"Segoe UI\",system-ui,-apple-system,Arial,sans-serif;\n  --t:.24s; --ease:cubic-bezier(.4,.16,.2,1);\n  font-family:var(--ff-body);color:var(--body);font-size:17px;line-height:1.72;background:var(--paper);-webkit-font-smoothing:antialiased}\n.shws-res *,.shws-res *::before,.shws-res *::after{box-sizing:border-box}\n.shws-res h1,.shws-res h2,.shws-res h3{font-family:var(--ff-head);color:var(--ink);font-weight:500;margin:0 0 .5em;line-height:1.14;text-wrap:balance}\n.shws-res p{margin:0 0 1rem;text-wrap:pretty}\n.shws-res p:last-child{margin-bottom:0}\n.shws-res svg{display:block}\n.shws-res .ico{width:1em;height:1em;fill:currentColor;flex:0 0 auto}\n.shws-res .res-sprite{position:absolute;width:0;height:0;overflow:hidden}\n.shws-res :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}\n.shws-res .res-wrap{width:100%;max-width:1150px;margin-inline:auto;padding-inline:24px;position:relative}\n.shws-res section[id]{scroll-margin-top:110px}\n\n/* breadcrumb (matches the site's loc-crumbs) */\n.shws-res .loc-crumbs{background:var(--paper-2);border-bottom:1px solid var(--line)}\n.shws-res .loc-crumbs .crumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;list-style:none;margin:0;padding:11px 0;color:var(--muted);font-size:.82rem;background:transparent}\n.shws-res .loc-crumbs .crumbs li{display:flex;align-items:center;gap:.5em;margin:0;min-width:0}\n.shws-res .loc-crumbs .crumbs li+li::before{content:\"\";width:5px;height:5px;border-radius:50%;background:var(--red);flex:none}\n.shws-res .loc-crumbs .crumbs a{color:var(--muted);text-decoration:none}\n.shws-res .loc-crumbs .crumbs a:hover{color:var(--navy)}\n.shws-res .loc-crumbs .crumbs [aria-current]{color:var(--ink);font-weight:600}\n\n/* buttons (match the site's btn, btn-primary and btn-onDark) */\n.shws-res .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.7em;font-family:var(--ff-head);font-weight:600;font-size:.98rem;line-height:1.2;letter-spacing:.015em;padding:14px 28px;border-radius:var(--r-pill);border:1.5px solid transparent;cursor:pointer;text-decoration:none;min-height:58px;-webkit-user-select:none;user-select:none;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease),color var(--t) var(--ease),transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}\n.shws-res .btn .ico{width:16px;height:16px;transition:transform var(--t) var(--ease)}\n.shws-res .btn:hover .ico-phone{transform:rotate(-12deg) scale(1.08)}\n.shws-res .btn-primary{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 12px 26px -12px rgba(203,66,54,.85)}\n.shws-res .btn-primary:hover{background:var(--red-700);border-color:var(--red-700);color:#fff;transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(203,66,54,.9)}\n.shws-res .btn-onDark{background:transparent;color:#fff;border-color:rgba(255,255,255,.42)}\n.shws-res .btn-onDark:hover{background:#fff;color:var(--navy-900);border-color:#fff;transform:translateY(-2px)}\n.shws-res .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}\n\n/* hero with topic picker */\n.shws-res .res-hero{position:relative;overflow:hidden;color:#fff;isolation:isolate;background:linear-gradient(150deg,#1b2b4f 0%,#111b33 58%,#0b1120 100%)}\n.shws-res .res-hero::before{content:\"\";position:absolute;inset:0;z-index:-1;pointer-events:none;\n  background:radial-gradient(70% 100% at 0% 0%,rgba(224,169,58,.13),transparent 60%),radial-gradient(55% 90% at 100% 100%,rgba(203,66,54,.17),transparent 62%)}\n.shws-res .res-hero>.res-wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:46px;align-items:center;padding-block:clamp(48px,6vw,84px)}\n.shws-res .res-hero .res-eb{display:inline-flex;align-items:center;gap:9px;font:700 .74rem/1 var(--ff-head);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}\n.shws-res .res-hero .res-eb::before{content:\"\";width:9px;height:9px;border-radius:50%;background:var(--red-acc);box-shadow:0 0 0 4px rgba(214,78,65,.25)}\n.shws-res .res-hero h1{color:#fff;font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px}\n.shws-res .res-hero h1 .accent{color:var(--gold)}\n.shws-res .res-hero .res-lede{margin:0;max-width:58ch;color:#d4dbe6;font-size:clamp(1.02rem,1.4vw,1.12rem);line-height:1.62}\n.shws-res .res-trust{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid rgba(255,255,255,.14)}\n.shws-res .res-trust li{display:inline-flex;align-items:center;gap:.5rem;margin:0;font-size:.88rem;font-weight:600;line-height:1.4;color:var(--d-body)}\n.shws-res .res-trust .ico{width:16px;height:16px;color:var(--gold)}\n.shws-res .res-topics{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);border-radius:var(--r-lg);padding:22px 22px 18px;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}\n.shws-res .res-topics>b{display:block;font:600 1.04rem/1.3 var(--ff-head);color:#fff;margin:0 0 2px}\n.shws-res .res-topics>span{display:block;font-size:.84rem;line-height:1.5;color:var(--d-muted);margin:0 0 14px}\n.shws-res .res-topics ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}\n.shws-res .res-topics li{margin:0}\n.shws-res .res-topics a{display:flex;align-items:center;gap:.75rem;min-height:52px;padding:12px 14px;border-radius:var(--r);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;font:600 .93rem/1.35 var(--ff-head);text-decoration:none;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease),transform var(--t) var(--ease)}\n.shws-res .res-topics a:hover{background:rgba(224,169,58,.14);border-color:var(--gold);transform:translateX(3px)}\n.shws-res .res-topics a .ico{width:16px;height:16px;color:var(--gold)}\n.shws-res .res-topics a .go{margin-left:auto;width:12px;height:12px;color:var(--d-muted)}\n.shws-res .res-topics a.urgent{background:rgba(203,66,54,.22);border-color:rgba(232,119,108,.45)}\n.shws-res .res-topics a.urgent:hover{background:rgba(203,66,54,.36);border-color:var(--red-300)}\n.shws-res .res-topics a.urgent .ico{color:#ffb3ab}\n\n/* sections and headings */\n.shws-res .res-sec{padding:clamp(52px,6.4vw,86px) 0}\n.shws-res .res-sec--white{background:var(--paper)}\n.shws-res .res-sec--tint{background:var(--paper-2)}\n.shws-res .res-head{max-width:760px;margin:0 0 34px}\n.shws-res .res-head.center{margin-inline:auto;text-align:center}\n.shws-res .res-label{display:inline-block;font:600 .72rem/1 var(--ff-head);letter-spacing:.14em;text-transform:uppercase;color:var(--red-acc);margin:0 0 11px}\n.shws-res .res-head h2{position:relative;margin:0;padding-bottom:16px;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.16}\n.shws-res .res-head h2::after{content:\"\";position:absolute;left:0;bottom:0;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold) 0%,var(--red) 100%)}\n.shws-res .res-head.center h2::after{left:50%;margin-left:-32px}\n\n/* short answer + prose */\n.shws-res .res-ans{max-width:80ch;margin:0 0 26px;padding:20px 22px;background:var(--navy-50);border:1px solid var(--line-hover);border-left:5px solid var(--red);border-radius:12px}\n.shws-res .res-ans .ab-t{display:block;font:600 .78rem/1.2 var(--ff-head);letter-spacing:.12em;text-transform:uppercase;color:var(--red-700);margin:0 0 .45rem}\n.shws-res .res-ans p{margin:0;font-size:1.02rem;line-height:1.66;color:var(--ink)}\n.shws-res .res-prose{max-width:78ch}\n.shws-res .res-prose p{font-size:1.02rem;line-height:1.72;color:#2b3444}\n.shws-res .res-prose a,.shws-res .res-faq .fq-body a{color:var(--red-700);font-weight:600;text-decoration:underline;text-underline-offset:2px}\n.shws-res .res-prose a:hover,.shws-res .res-faq .fq-body a:hover{color:var(--navy)}\n\n/* guide cards */\n.shws-res .res-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}\n.shws-res .res-card{display:flex;flex-direction:column;gap:.5rem;padding:24px 22px;background:#fff;border:1px solid var(--line-card);border-radius:var(--r);text-decoration:none;transition:transform .18s,box-shadow .18s,border-color .18s}\n.shws-res .res-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px -22px rgba(13,20,38,.32);border-color:var(--line-hover)}\n.shws-res .res-card .ico{width:20px;height:20px;color:var(--red-acc)}\n.shws-res .res-card b{font:600 1.08rem/1.3 var(--ff-head);color:var(--navy-900)}\n.shws-res .res-card span{font-size:.93rem;line-height:1.56;color:var(--body)}\n\n/* FAQ */\n.shws-res .res-faq{max-width:860px;margin:0 auto}\n.shws-res .faq{background:#fff;border:1px solid var(--line-card);border-radius:12px;margin:0 0 11px;overflow:hidden;transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}\n.shws-res .faq[open]{border-color:var(--line-hover);box-shadow:0 18px 42px -26px rgba(13,20,38,.3)}\n.shws-res .faq>summary{display:flex;align-items:center;gap:.9rem;cursor:pointer;list-style:none;min-height:44px;padding:17px 20px;font:600 1.02rem/1.4 var(--ff-head);color:var(--navy-900);transition:background-color var(--t) var(--ease)}\n.shws-res .faq>summary::-webkit-details-marker{display:none}\n.shws-res .faq>summary:hover{background:var(--paper-2)}\n.shws-res .faq .fq-mark{flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--red-50);color:var(--red-acc);transition:transform var(--t) var(--ease),background-color var(--t) var(--ease),color var(--t) var(--ease)}\n.shws-res .faq .fq-mark .ico{width:12px;height:12px}\n.shws-res .faq[open] .fq-mark{transform:rotate(180deg);background:var(--red);color:#fff}\n.shws-res .faq .fq-body{padding:0 20px 18px 60px}\n.shws-res .faq .fq-body p{margin:0;font-size:.97rem;line-height:1.66;color:var(--body)}\n\n/* end call to action */\n.shws-res .res-cta{position:relative;overflow:hidden;isolation:isolate;border-radius:var(--r-lg);padding:clamp(32px,4vw,50px) clamp(24px,4vw,48px);background:linear-gradient(150deg,#0d1426,#17223b);color:#fff;box-shadow:0 24px 60px -34px rgba(13,20,38,.6)}\n.shws-res .res-cta::after{content:\"\";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(55% 120% at 100% 100%,rgba(203,66,54,.24),transparent 60%)}\n.shws-res .res-cta .res-label{color:var(--gold)}\n.shws-res .res-cta h2{color:#fff;margin:0 0 11px;max-width:24ch;font-size:clamp(1.5rem,2.7vw,2.05rem);line-height:1.16}\n.shws-res .res-cta p{margin:0;max-width:62ch;color:#c7d0df;line-height:1.62}\n.shws-res .res-cta .ec-note{margin-top:18px;font-size:.86rem;color:var(--d-muted)}\n\n@media (max-width:1024px){\n  .shws-res .res-hero>.res-wrap{grid-template-columns:1fr;gap:30px}\n  .shws-res .res-cards{grid-template-columns:repeat(2,minmax(0,1fr))}\n}\n@media (max-width:760px){\n  .shws-res{font-size:16px}\n  .shws-res .res-wrap{padding-inline:20px}\n  .shws-res .res-cards{grid-template-columns:1fr}\n  .shws-res .btns .btn{width:100%}\n  .shws-res .res-topics{padding:18px 16px 15px}\n  .shws-res .faq>summary{padding:16px 18px;font-size:.98rem}\n  .shws-res .faq .fq-body{padding:0 18px 18px}\n}\n@media (prefers-reduced-motion:reduce){\n  .shws-res *{transition-duration:1ms!important}\n  .shws-res .btn:hover,.shws-res .res-card:hover,.shws-res .res-topics a:hover{transform:none}\n}\n",
+  "fonts": [
+    "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+  ],
+  "body": "",
+  "_schemas": [
+    {
+      "type": "CollectionPage",
+      "data": {
+        "@id": "https://sydneyhotwatersystems.com.au/resources/#webpage",
+        "@type": "CollectionPage",
+        "name": "Hot Water Guides and Resources",
+        "description": "Hot water guides from a licensed Sydney team: choosing a system, costs and rebates, sizing, brands, upkeep and when to repair or replace. 13 guides.",
+        "url": "https://sydneyhotwatersystems.com.au/resources/",
+        "inLanguage": "en-AU",
+        "isPartOf": {
+          "@id": "https://sydneyhotwatersystems.com.au/#website"
+        },
+        "publisher": {
+          "@id": "https://sydneyhotwatersystems.com.au/#localbusiness"
+        },
+        "breadcrumb": {
+          "@id": "https://sydneyhotwatersystems.com.au/resources/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://sydneyhotwatersystems.com.au/resources/#itemlist"
+        }
+      }
+    },
+    {
+      "type": "WebSite",
+      "data": {
+        "@id": "https://sydneyhotwatersystems.com.au/#website",
+        "@type": "WebSite",
+        "inLanguage": "en-AU",
+        "name": "Sydney Hot Water Systems",
+        "publisher": {
+          "@id": "https://sydneyhotwatersystems.com.au/#localbusiness"
+        },
+        "url": "https://sydneyhotwatersystems.com.au/"
+      }
+    },
+    {
+      "type": "Plumber",
+      "data": {
+        "@id": "https://sydneyhotwatersystems.com.au/#localbusiness",
+        "@type": "Plumber",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "AU",
+          "addressLocality": "Lidcombe",
+          "addressRegion": "NSW",
+          "postalCode": "2141",
+          "streetAddress": "93B John St"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Sydney"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Greater Sydney"
+          },
+          {
+            "@type": "State",
+            "name": "New South Wales"
+          }
+        ],
+        "description": "Supply, installation, repair and servicing of gas, electric, solar and heat pump hot water systems for homes and businesses across Sydney.",
+        "email": "info@sydneyhotwatersystems.com.au",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8560964,
+          "longitude": 151.0465669
+        },
+        "image": "https://sydneyhotwatersystems.com.au/uploads/shws-logo.png",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sydneyhotwatersystems.com.au/uploads/shws-logo.png"
+        },
+        "name": "Sydney Hot Water Systems",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "closes": "23:59",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00"
+          }
+        ],
+        "priceRange": "$$-$$$$",
+        "sameAs": [
+          "https://www.facebook.com/sydneysystems",
+          "https://www.instagram.com/sydneyhotwatersystems.com.au/",
+          "https://x.com/SydneySystems",
+          "https://www.youtube.com/channel/UCqZ6_vDFDvFXIxGMNXbPAyA"
+        ],
+        "telephone": "+611300096668",
+        "url": "https://sydneyhotwatersystems.com.au/"
+      }
+    },
+    {
+      "type": "BreadcrumbList",
+      "data": {
+        "@id": "https://sydneyhotwatersystems.com.au/resources/#breadcrumb",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sydneyhotwatersystems.com.au/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Resources",
+            "item": "https://sydneyhotwatersystems.com.au/resources/"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ItemList",
+      "data": {
+        "@id": "https://sydneyhotwatersystems.com.au/resources/#itemlist",
+        "@type": "ItemList",
+        "name": "Hot water guides",
+        "numberOfItems": 13,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Gas vs Electric vs Heat Pump: Which Hot Water System Is Best?",
+            "url": "https://sydneyhotwatersystems.com.au/resources/gas-vs-electric-vs-heat-pump/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Heat Pump Hot Water Explained: How It Works & Is It Worth It",
+            "url": "https://sydneyhotwatersystems.com.au/resources/heat-pump-hot-water-explained/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Continuous Flow vs Storage Hot Water: Which Suits Your Home?",
+            "url": "https://sydneyhotwatersystems.com.au/continuous-flow-vs-storage-hot-water/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "What Size Hot Water System Do You Need?",
+            "url": "https://sydneyhotwatersystems.com.au/resources/what-size-hot-water-system/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Rheem vs Rinnai vs Dux: Choosing a Hot Water Brand",
+            "url": "https://sydneyhotwatersystems.com.au/resources/hot-water-brands-compared/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Hot Water System Cost Guide (Sydney, 2026)",
+            "url": "https://sydneyhotwatersystems.com.au/resources/hot-water-system-cost-guide-sydney/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "NSW Hot Water Rebates Explained (2026)",
+            "url": "https://sydneyhotwatersystems.com.au/resources/nsw-hot-water-rebates-explained/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Moving a Hot Water System: What Relocation Involves",
+            "url": "https://sydneyhotwatersystems.com.au/moving-a-hot-water-system/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "How Long Do Hot Water Systems Last?",
+            "url": "https://sydneyhotwatersystems.com.au/resources/how-long-do-hot-water-systems-last/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "How Old Is My Hot Water System? How to Read the Data Plate",
+            "url": "https://sydneyhotwatersystems.com.au/how-old-is-my-hot-water-system/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "Hot Water Maintenance Guide: Keep Your System Healthy",
+            "url": "https://sydneyhotwatersystems.com.au/resources/hot-water-maintenance-guide/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "Hot Water Safety Checks: Gas, Pressure & Scald Risks",
+            "url": "https://sydneyhotwatersystems.com.au/resources/hot-water-safety-checks/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "Hot Water System: Repair or Replace?",
+            "url": "https://sydneyhotwatersystems.com.au/resources/repair-or-replace-hot-water/"
+          }
+        ]
+      }
+    }
+  ]
+}

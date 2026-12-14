@@ -3655,5 +3655,21 @@
     "updatedBy": "gabriel",
     "featuredImageAlt": "Hot water system installed on an out",
     "featuredImage": "/uploads/moving-a-hot-water-system-what-relocatio-65721883.jpg"
+  },
+  {
+    "id": "pg-282",
+    "path": "/resources",
+    "type": "post",
+    "title": "Hot Water Resources | Sydney Hot Water Guides and Advice",
+    "seoTitle": "Hot Water Resources | Sydney Hot Water Guides and Advice",
+    "seoDescription": "Hot water guides from a licensed Sydney team: choosing a system, costs and rebates, sizing, brands, upkeep and when to repair or replace. 13 guides.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-14T03:02:18.967Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T03:02:18.967Z",
+    "updatedBy": "gabriel"
   }
 ]
