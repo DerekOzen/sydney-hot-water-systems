@@ -2026,8 +2026,9 @@
     "category": "Shop",
     "createdAt": "2026-11-11T20:01:43.438Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-18T09:08:04.186Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-24T06:10:35.428Z",
+    "updatedBy": "sebastian",
+    "noindex": true
   },
   {
     "id": "pg-196",
