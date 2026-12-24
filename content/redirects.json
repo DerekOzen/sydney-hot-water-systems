@@ -1783,5 +1783,166 @@
     "code": 301,
     "at": "2026-11-13T05:39:31.892Z",
     "fromRaw": "/why-thermann-electric-hot-water-heater-trips-circuit-breaker"
+  },
+  {
+    "from": "/2025/09/30/why-do-families-need-the-best-electric-hot-water-systems",
+    "to": "/product-category/electric",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/2025/09/30/why-do-families-need-the-best-electric-hot-water-systems"
+  },
+  {
+    "from": "/brands/dux",
+    "to": "/brand/dux",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/dux"
+  },
+  {
+    "from": "/brands/rheem",
+    "to": "/brand/rheem",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/rheem"
+  },
+  {
+    "from": "/brands/thermann",
+    "to": "/brand/thermann",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/thermann"
+  },
+  {
+    "from": "/gas-vs-heat-pump-hot-water-running-cost-sydne",
+    "to": "/resources/gas-vs-electric-vs-heat-pump",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/gas-vs-heat-pump-hot-water-running-cost-sydne"
+  },
+  {
+    "from": "/hot-water-installation-sydney",
+    "to": "/services/hot-water-installation",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/hot-water-installation-sydney"
+  },
+  {
+    "from": "/hot-water-repair-sydney",
+    "to": "/services/hot-water-repairs",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/hot-water-repair-sydney"
+  },
+  {
+    "from": "/hot-water-system-installation",
+    "to": "/services/hot-water-installation",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/hot-water-system-installation"
+  },
+  {
+    "from": "/hot-water-system-replacement-sydney",
+    "to": "/services/hot-water-system-replacement",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/hot-water-system-replacement-sydney"
+  },
+  {
+    "from": "/nsw/hot-water-installation-blacktown",
+    "to": "/locations/nsw/hot-water-repairs-western-sydney/hot-water-blacktown",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/nsw/hot-water-installation-blacktown"
+  },
+  {
+    "from": "/nsw/hot-water-installation-quakers-hill",
+    "to": "/locations/nsw/hot-water-repairs-western-sydney/hot-water-blacktown",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/nsw/hot-water-installation-quakers-hill"
+  },
+  {
+    "from": "/nsw/hot-water-installation-seaforth",
+    "to": "/locations/nsw/hot-water-repairs-northern-beaches",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/nsw/hot-water-installation-seaforth"
+  },
+  {
+    "from": "/product-category/b26",
+    "to": "/product-category/infinity",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-category/b26"
+  },
+  {
+    "from": "/product-tag/dux-250l-3-6kw-proflo-electric-hot-water-system-single-element",
+    "to": "/product/dux-250l-3-6kw-proflo-electric-hot-water-system-single-element",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-tag/dux-250l-3-6kw-proflo-electric-hot-water-system-single-element"
+  },
+  {
+    "from": "/product-tag/dux-25l-2-4kw-proflo-electric-hot-water-system-single-element",
+    "to": "/product/dux-25l-2-4kw-proflo-electric-hot-water-system-single-element",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-tag/dux-25l-2-4kw-proflo-electric-hot-water-system-single-element"
+  },
+  {
+    "from": "/product-tag/rheem-eziset-smartphone-remote-controller-kit",
+    "to": "/product/rheem-eziset-smartphone-remote-controller-kit",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-tag/rheem-eziset-smartphone-remote-controller-kit"
+  },
+  {
+    "from": "/product-tag/rheem-hot-water",
+    "to": "/brand/rheem",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-tag/rheem-hot-water"
+  },
+  {
+    "from": "/product/rinnai-32l-infinity-enviro-continuous-flow-gas-hot-water-system-60-degree-ng",
+    "to": "/product/rinnai-32l-infinity-continuous-flow-gas-hot-water-system-60-degree",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product/rinnai-32l-infinity-enviro-continuous-flow-gas-hot-water-system-60-degree-ng"
+  },
+  {
+    "from": "/thermann-hot-water-service",
+    "to": "/brand/thermann",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/thermann-hot-water-service"
+  },
+  {
+    "from": "/brands/rinnai",
+    "to": "/brand/rinnai",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/rinnai"
+  },
+  {
+    "from": "/brands/aquamax",
+    "to": "/brand/aquamax",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/aquamax"
+  },
+  {
+    "from": "/brands/evoheat",
+    "to": "/brand/evoheat",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/brands/evoheat"
+  },
+  {
+    "from": "/product-tag/aquamax-400l-stainless-steel-electric-storage-hot-water-system",
+    "to": "/product/aquamax-400l-stainless-steel-electric-storage-hot-water-system",
+    "code": 301,
+    "at": "2026-12-24T06:35:46.182Z",
+    "fromRaw": "/product-tag/aquamax-400l-stainless-steel-electric-storage-hot-water-system"
   }
 ]
